@@ -15,7 +15,7 @@
     "express": "^4.18.1",
     "mongodb": "^4.7.0",
     "pg": "^8.7.3",
-    "webpack": "^5.73.0"
+    "webpack": "^5.105.0"
   },
   "devDependencies": {
     "@types/body-parser": "^1.19.2",
